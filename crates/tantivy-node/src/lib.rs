@@ -366,8 +366,9 @@ impl Searcher {
     }
 }
 
-#[neon::export(class, ts_no_constructor)]
+#[neon::export(class)]
 impl Searcher {
+    #[neon(private)]
     fn new(
         index: Arc<OpenIndex>,
     ) -> Result<Self, Error> {
@@ -619,13 +620,10 @@ struct Query {
     query: Arc<Box<dyn t::Query>>,
 }
 
-#[neon::export(class, ts_no_constructor)]
+#[neon::export(class)]
 impl Query {
-    fn new(
-        query: Arc<Box<dyn t::Query>>,
-    ) -> Self {
-        Self { query }
-    }
+    #[neon(private)]
+    fn new();
 }
 
 struct OpenIndex {
