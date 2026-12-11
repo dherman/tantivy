@@ -358,6 +358,14 @@ struct Searcher {
 }
 
 impl Searcher {
+    fn new(
+        index: Arc<OpenIndex>,
+    ) -> Result<Self, Error> {
+        Ok(Self {
+            searcher: Arc::new(index.reader.lock().map_err(|_| "mutex poisoned")?.searcher()),
+        })
+    }
+
     fn interpret_field(&self, field: &str) -> Result<Field, Error> {
         Ok(self.searcher
             .index()
@@ -368,15 +376,6 @@ impl Searcher {
 
 #[neon::export(class)]
 impl Searcher {
-    #[neon(private)]
-    fn new(
-        index: Arc<OpenIndex>,
-    ) -> Result<Self, Error> {
-        Ok(Self {
-            searcher: Arc::new(index.reader.lock().map_err(|_| "mutex poisoned")?.searcher()),
-        })
-    }
-
     fn term_query(
         &self,
         term: String,
@@ -621,10 +620,7 @@ struct Query {
 }
 
 #[neon::export(class)]
-impl Query {
-    #[neon(private)]
-    fn new();
-}
+impl Query {}
 
 struct OpenIndex {
     index: t::Index,
