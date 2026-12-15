@@ -430,7 +430,7 @@ checksum = "2195bf6aa996a481483b29d62a7663eed3fe39600c460e323f8ff41e90bdd89b"
 [[package]]
 name = "neon"
 version = "1.1.1"
-source = "git+https://github.com/neon-bindings/neon.git?branch=dherman%2Fts-type-gen#04db51d2905e987f7445e8b61d694d0ed7741bc2"
+source = "git+https://github.com/neon-bindings/neon.git?branch=dherman%2Fts-type-gen#734dc28c622575ce7c0f5e7ab40e3e9a47a7a72b"
 dependencies = [
  "either",
  "getrandom",
@@ -444,22 +444,24 @@ dependencies = [
  "serde",
  "serde_json",
  "smallvec",
+ "unicode-ident",
 ]
 
 [[package]]
 name = "neon-macros"
 version = "1.1.1"
-source = "git+https://github.com/neon-bindings/neon.git?branch=dherman%2Fts-type-gen#04db51d2905e987f7445e8b61d694d0ed7741bc2"
+source = "git+https://github.com/neon-bindings/neon.git?branch=dherman%2Fts-type-gen#734dc28c622575ce7c0f5e7ab40e3e9a47a7a72b"
 dependencies = [
  "proc-macro2",
  "quote",
  "syn 2.0.89",
+ "unicode-ident",
 ]
 
 [[package]]
 name = "neon-ts-rs"
 version = "0.1.0"
-source = "git+https://github.com/neon-bindings/neon.git?branch=dherman%2Fts-type-gen#04db51d2905e987f7445e8b61d694d0ed7741bc2"
+source = "git+https://github.com/neon-bindings/neon.git?branch=dherman%2Fts-type-gen#734dc28c622575ce7c0f5e7ab40e3e9a47a7a72b"
 dependencies = [
  "neon-ts-rs-macros",
  "neon-typescript",
@@ -469,7 +471,7 @@ dependencies = [
 [[package]]
 name = "neon-ts-rs-macros"
 version = "0.1.0"
-source = "git+https://github.com/neon-bindings/neon.git?branch=dherman%2Fts-type-gen#04db51d2905e987f7445e8b61d694d0ed7741bc2"
+source = "git+https://github.com/neon-bindings/neon.git?branch=dherman%2Fts-type-gen#734dc28c622575ce7c0f5e7ab40e3e9a47a7a72b"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -479,7 +481,7 @@ dependencies = [
 [[package]]
 name = "neon-typescript"
 version = "0.1.0"
-source = "git+https://github.com/neon-bindings/neon.git?branch=dherman%2Fts-type-gen#04db51d2905e987f7445e8b61d694d0ed7741bc2"
+source = "git+https://github.com/neon-bindings/neon.git?branch=dherman%2Fts-type-gen#734dc28c622575ce7c0f5e7ab40e3e9a47a7a72b"
 
 [[package]]
 name = "nom"
