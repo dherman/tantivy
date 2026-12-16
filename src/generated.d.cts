@@ -51,7 +51,7 @@ declare module "./load.cjs" {
   export declare class TextAnalyzer {
     private readonly [__neon_tag]: unknown;
     constructor(filters?: TextAnalyzerOptions | null);
-    tokenize(this: TextAnalyzer, text: string): Array<Token>;
+    tokenize(this: TextAnalyzer, text: string): Token[];
   }
 
   export {};
