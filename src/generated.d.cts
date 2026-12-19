@@ -40,18 +40,18 @@ declare module "./load.cjs" {
     private readonly [__neon_tag]: unknown;
     private constructor();
     termQuery(this: Searcher, term: string, field: string, options?: IndexRecordOption | null): Query;
-    phraseQuery(this: Searcher, terms: string[], field: string): Query;
+    phraseQuery(this: Searcher, terms: Array<string>, field: string): Query;
     fuzzyTermQuery(this: Searcher, term: string, field: string, options?: FuzzyTermQueryOptions | null): Query;
     regexpQuery(this: Searcher, pattern: string, field: string): Query;
-    phrasePrefixQuery(this: Searcher, terms: string[], field: string): Query;
-    searchSync(this: Searcher, query: Query, options?: SearchOptions | null): [number, string][];
-    search(this: Searcher, query: Query, options?: SearchOptions | null): Promise<[number, string][]>;
-    searchTerms(this: Searcher, field: string, pattern: string): string[];
+    phrasePrefixQuery(this: Searcher, terms: Array<string>, field: string): Query;
+    searchSync(this: Searcher, query: Query, options?: SearchOptions | null): Array<[number, string]>;
+    search(this: Searcher, query: Query, options?: SearchOptions | null): Promise<Array<[number, string]>>;
+    searchTerms(this: Searcher, field: string, pattern: string): Array<string>;
   }
   export declare class TextAnalyzer {
     private readonly [__neon_tag]: unknown;
     constructor(filters?: TextAnalyzerOptions | null);
-    tokenize(this: TextAnalyzer, text: string): Token[];
+    tokenize(this: TextAnalyzer, text: string): Array<Token>;
   }
 
   export {};
